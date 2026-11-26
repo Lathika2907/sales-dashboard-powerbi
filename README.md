@@ -24,7 +24,7 @@ Dates are synthetic (2022 to 2035) and there is no cost data, so profit cannot b
 ## Files
 - `Sales_Dashboard.pbix`: Power BI file
 - `Sales_Dashboard.pdf`: dashboard and insights summary
-- `ecommerce_sales_analytics_5000.csv`: raw dataset
+- `ecommerce_sales_analytics_5000-selected-columns raw.csv`: raw dataset
 
 ## Tools
 Power BI, Power Query, DAX
